@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>TaskFlow</h1>
+        <p>Manage your work smartly</p>
+    </header>
+
+    <main class="container">
+
+        <section class="add-task">
+            <h2>Add New Task</h2>
+            <input type="text" placeholder="Enter task name">
+            <select>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+            <button>Add Task</button>
+        </section>
+
+        <section class="board">
+
+            <div class="column">
+                <h2>To Do <span>(3)</span></h2>
+
+                <div class="task-card">
+                    <h3>Design Homepage</h3>
+                    <span class="priority-high">High</span>
+                    <p>Due: 20 Dec 2026</p>
+                </div>
+
+                <div class="task-card">
+                    <h3>Learn HTML</h3>
+                    <span class="priority-medium">Medium</span>
+                    <p>Due: 22 Dec 2026</p>
+                </div>
+            </div>
+
+            <div class="column">
+                <h2>In Progress <span>(3)</span></h2>
+
+                <div class="task-card">
+                    <h3>Create CSS Layout</h3>
+                    <span class="priority-high">High</span>
+                    <p>Due: 24 Dec 2026</p>
+                </div>
+
+                <div class="task-card">
+                    <h3>Build Navigation</h3>
+                    <span class="priority-low">Low</span>
+                    <p>Due: 25 Dec 2026</p>
+                </div>
+            </div>
+
+            <div class="column">
+                <h2>Done <span>(3)</span></h2>
+
+                <div class="task-card">
+                    <h3>Install VS Code</h3>
+                    <span class="priority-low">Low</span>
+                    <p>Due: 15 Dec 2026</p>
+                </div>
+
+                <div class="task-card">
+                    <h3>Create Project Folder</h3>
+                    <span class="priority-medium">Medium</span>
+                    <p>Due: 16 Dec 2026</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>
